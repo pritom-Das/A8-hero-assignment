@@ -10,7 +10,7 @@ import {
 } from "recharts";
 
 const RatingChart = ({ ratings }) => {
-  console.log(ratings);
+  //   console.log(ratings);
   return (
     <div>
       <div className="text-[#001931] font-medium text-xl">Ratings</div>

@@ -3,6 +3,7 @@ import useApps from "../Hook/useApps";
 import { NavLink, useParams } from "react-router";
 import { ArrowDownToLine, Star, ThumbsUp } from "lucide-react";
 import RatingChart from "../Components/RatingChart";
+import { addTOstore } from "../Localstorage/localstorage";
 
 const AppDetails = () => {
   const { appsdata } = useApps();
@@ -21,7 +22,11 @@ const AppDetails = () => {
     image,
     ratings,
   } = app;
-  console.log(ratings);
+  // console.log(ratings);
+
+  const handleInstallation = (id) => {
+    addTOstore(id);
+  };
   return (
     <div>
       {/* app div */}
@@ -62,18 +67,28 @@ const AppDetails = () => {
             </div>
           </div>
           <div className="my-4">
-            <NavLink className="bg-[#00D390] px-5 py-3 rounded-sm">
+            <NavLink
+              onClick={() => handleInstallation(IntId)}
+              className="bg-[#00D390] px-5 py-3 rounded-sm"
+            >
               Install Now <span>({size}MB)</span>
             </NavLink>
           </div>
         </div>
       </div>
       {/* line */}
-      <div className="border-t-2 border-gray-300 w-full mt-5"></div>
 
+      <div className="border-t-2 border-gray-300 w-full mt-5"></div>
       {/* chart div */}
       <div>
         <RatingChart ratings={ratings}></RatingChart>
+      </div>
+      {/* line */}
+
+      <div className="border-t-2 border-gray-300 w-full mt-5"></div>
+      <div>
+        <h2 className="text-[#001931] font-medium text-xl">Description</h2>
+        <p className=" text-[#627382] text-base">{description}</p>
       </div>
     </div>
   );

@@ -8,7 +8,7 @@
     "size": 42,
     "reviews": 128,
     "ratingAvg": 4.3,
-    "downloads": 5400,
+    "downloads": "5M",
     "ratings": [
       { "name": "1 star", "count": 12 },
       { "name": "2 star", "count": 9 },
@@ -26,7 +26,7 @@
     "size": 55,
     "reviews": 210,
     "ratingAvg": 4.5,
-    "downloads": 12000,
+    "downloads": "10M",
     "ratings": [
       { "name": "1 star", "count": 10 },
       { "name": "2 star", "count": 14 },
@@ -37,14 +37,14 @@
   },
   {
     "id": 3,
-    "image": "https://i.ibb.co.com/dsjSdDyj/demo-app-3.webp",
+    "image": "https://i.ibb.co.com/PGHS5z0F/demo-app-2.webp",
     "title": "NoteHub",
     "companyName": "SmartNotes",
     "description": "NoteHub allows you to take notes quickly and organize them intelligently. With rich text support, tagging, and cloud sync, you never lose track of your ideas. Perfect for students, professionals, and creatives who need a reliable note-taking tool.",
     "size": 25,
     "reviews": 95,
     "ratingAvg": 4.1,
-    "downloads": 7000,
+    "downloads":"15M",
     "ratings": [
       { "name": "1 star", "count": 5 },
       { "name": "2 star", "count": 12 },
@@ -62,7 +62,7 @@
     "size": 65,
     "reviews": 150,
     "ratingAvg": 4.4,
-    "downloads": 10500,
+    "downloads": "3M",
     "ratings": [
       { "name": "1 star", "count": 6 },
       { "name": "2 star", "count": 9 },
@@ -80,7 +80,7 @@
     "size": 40,
     "reviews": 180,
     "ratingAvg": 4.3,
-    "downloads": 15000,
+    "downloads": "1M",
     "ratings": [
       { "name": "1 star", "count": 8 },
       { "name": "2 star", "count": 12 },
@@ -98,7 +98,7 @@
     "size": 88,
     "reviews": 300,
     "ratingAvg": 4.6,
-    "downloads": 23000,
+    "downloads": "3M",
     "ratings": [
       { "name": "1 star", "count": 10 },
       { "name": "2 star", "count": 12 },
@@ -116,7 +116,7 @@
     "size": 72,
     "reviews": 420,
     "ratingAvg": 4.7,
-    "downloads": 26000,
+    "downloads": "6M",
     "ratings": [
       { "name": "1 star", "count": 10 },
       { "name": "2 star", "count": 8 },
@@ -134,7 +134,7 @@
     "size": 110,
     "reviews": 500,
     "ratingAvg": 4.5,
-    "downloads": 40000,
+    "downloads": "7M",
     "ratings": [
       { "name": "1 star", "count": 20 },
       { "name": "2 star", "count": 25 },
@@ -152,7 +152,7 @@
     "size": 38,
     "reviews": 100,
     "ratingAvg": 4.2,
-    "downloads": 9000,
+    "downloads": "9M",
     "ratings": [
       { "name": "1 star", "count": 5 },
       { "name": "2 star", "count": 10 },
@@ -170,7 +170,7 @@
     "size": 28,
     "reviews": 75,
     "ratingAvg": 4.0,
-    "downloads": 6500,
+    "downloads": "7M",
     "ratings": [
       { "name": "1 star", "count": 5 },
       { "name": "2 star", "count": 10 },
@@ -188,7 +188,7 @@
     "size": 70,
     "reviews": 310,
     "ratingAvg": 4.6,
-    "downloads": 21000,
+    "downloads": "5M",
     "ratings": [
       { "name": "1 star", "count": 10 },
       { "name": "2 star", "count": 15 },
@@ -206,7 +206,7 @@
     "size": 52,
     "reviews": 210,
     "ratingAvg": 4.5,
-    "downloads": 14000,
+    "downloads": "4M",
     "ratings": [
       { "name": "1 star", "count": 10 },
       { "name": "2 star", "count": 15 },
@@ -224,7 +224,7 @@
     "size": 60,
     "reviews": 180,
     "ratingAvg": 4.5,
-    "downloads": 13000,
+    "downloads": "1M",
     "ratings": [
       { "name": "1 star", "count": 10 },
       { "name": "2 star", "count": 15 },
@@ -242,7 +242,7 @@
     "size": 35,
     "reviews": 90,
     "ratingAvg": 4.2,
-    "downloads": 7500,
+    "downloads": "4M",
     "ratings": [
       { "name": "1 star", "count": 5 },
       { "name": "2 star", "count": 10 },
@@ -260,7 +260,7 @@
     "size": 110,
     "reviews": 420,
     "ratingAvg": 4.6,
-    "downloads": 28000,
+    "downloads": "5M",
     "ratings": [
       { "name": "1 star", "count": 12 },
       { "name": "2 star", "count": 18 },
@@ -278,7 +278,7 @@
     "size": 80,
     "reviews": 400,
     "ratingAvg": 4.7,
-    "downloads": 30000,
+    "downloads": "6M",
     "ratings": [
       { "name": "1 star", "count": 15 },
       { "name": "2 star", "count": 10 },
@@ -296,7 +296,7 @@
     "size": 65,
     "reviews": 250,
     "ratingAvg": 4.5,
-    "downloads": 19000,
+    "downloads": "1M",
     "ratings": [
       { "name": "1 star", "count": 12 },
       { "name": "2 star", "count": 20 },
@@ -314,7 +314,7 @@
     "size": 55,
     "reviews": 200,
     "ratingAvg": 4.4,
-    "downloads": 16000,
+    "downloads": "12M",
     "ratings": [
       { "name": "1 star", "count": 10 },
       { "name": "2 star", "count": 15 },
@@ -332,7 +332,7 @@
     "size": 100,
     "reviews": 220,
     "ratingAvg": 4.6,
-    "downloads": 18000,
+    "downloads": "10M",
     "ratings": [
       { "name": "1 star", "count": 8 },
       { "name": "2 star", "count": 12 },
@@ -350,13 +350,13 @@
     "size": 120,
     "reviews": 500,
     "ratingAvg": 4.4,
-    "downloads": 40000,
+    "downloads": "11M",
     "ratings": [
-      { "name": "1 star", "count": 20 },
-      { "name": "2 star", "count": 25 },
-      { "name": "3 star", "count": 80 },
-      { "name": "4 star", "count": 150 },
-      { "name": "5 star", "count": 225 }
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 80000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 22500 }
     ]
   }
 ]

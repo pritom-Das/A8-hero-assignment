@@ -1,10 +1,14 @@
 import { ArrowDownToLine, Star } from "lucide-react";
 import React from "react";
+import { NavLink } from "react-router";
 
 const AppsCard = ({ apps }) => {
-  const { title, image, downloads, ratingAvg } = apps;
+  const { title, image, downloads, ratingAvg, id } = apps;
   return (
-    <div className="shadow-lg  p-2 rounded-2xl transform transition duration-300 hover:scale-102 border-gray-300">
+    <NavLink
+      to={`/app/${id}`}
+      className="shadow-lg  p-2 rounded-2xl transform transition duration-300 hover:scale-102 border-gray-300"
+    >
       <div className=" flex flex-col items-center ">
         <img src={image} alt="" className="w-full rounded-xl" />
       </div>
@@ -28,7 +32,7 @@ const AppsCard = ({ apps }) => {
           </div>
         </div>
       </div>
-    </div>
+    </NavLink>
   );
 };
 

@@ -22,7 +22,7 @@ const Home = () => {
             Explore All Trending Apps on the Market developed by us
           </p>
         </div>
-        <div className="grid grid-cols-4 gap-3 mt-6">
+        <div className="grid grid-cols-1 lg:grid-cols-4 gap-3 mt-6">
           {homepageApps.map((apps) => (
             <AppsCard apps={apps} key={apps.id}></AppsCard>
           ))}

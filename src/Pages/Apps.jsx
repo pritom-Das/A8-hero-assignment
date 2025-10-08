@@ -1,10 +1,54 @@
 import React from "react";
 import useApps from "../Hook/useApps";
+import AppsCard from "../Components/AppsCard";
 
 const Apps = () => {
   const { appsdata } = useApps();
   console.log(appsdata);
-  return <div>THis is apps page</div>;
+  return (
+    <div>
+      <div className=" text-center">
+        <h2 className="text-[#001931] font-bold text-4xl">
+          Our All Application{" "}
+        </h2>
+        <p className="text-[#627382] mt-1.5 text-sm">
+          Explore All Trending Apps on the Market developed by us
+        </p>
+      </div>
+      <div className="flex items-center justify-between">
+        <p className="font-semibold text-xl">
+          <span>({appsdata.length}) </span>Apps found
+        </p>
+        <div>
+          <label className="input">
+            <svg
+              className="h-[1em] opacity-50"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+            >
+              <g
+                strokeLinejoin="round"
+                strokeLinecap="round"
+                strokeWidth="2.5"
+                fill="none"
+                stroke="currentColor"
+              >
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </g>
+            </svg>
+            <input type="search" required placeholder="Search" />
+          </label>
+        </div>
+      </div>
+      {/* card div */}
+      <div className="grid grid-cols-1 lg:grid-cols-4 gap-3 mt-6">
+        {appsdata.map((apps) => (
+          <AppsCard apps={apps} key={apps.id}></AppsCard>
+        ))}
+      </div>
+    </div>
+  );
 };
 
 export default Apps;

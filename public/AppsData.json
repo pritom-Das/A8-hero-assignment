@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/20hM2mTG/demo-app-6.webp",
+    "title": "TaskFlow",
+    "companyName": "Prodigy Apps",
+    "description": "TaskFlow helps you organize your daily tasks and manage projects efficiently. It comes with smart reminders, priority management, and collaborative features to enhance team productivity. Stay focused and meet deadlines with ease using TaskFlow.",
+    "size": 42,
+    "reviews": 128,
+    "ratingAvg": 4.3,
+    "downloads": 5400,
+    "ratings": [
+      { "name": "1 star", "count": 12 },
+      { "name": "2 star", "count": 9 },
+      { "name": "3 star", "count": 18 },
+      { "name": "4 star", "count": 45 },
+      { "name": "5 star", "count": 44 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/dsjSdDyj/demo-app-4.webp",
+    "title": "FitTrack",
+    "companyName": "Healthify",
+    "description": "FitTrack helps you monitor workouts, track calories, and maintain a healthy lifestyle. The app offers personalized workout plans, nutrition suggestions, and progress analytics. Stay motivated and achieve your fitness goals with FitTrack.",
+    "size": 55,
+    "reviews": 210,
+    "ratingAvg": 4.5,
+    "downloads": 12000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 14 },
+      { "name": "3 star", "count": 30 },
+      { "name": "4 star", "count": 70 },
+      { "name": "5 star", "count": 86 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/dsjSdDyj/demo-app-3.webp",
+    "title": "NoteHub",
+    "companyName": "SmartNotes",
+    "description": "NoteHub allows you to take notes quickly and organize them intelligently. With rich text support, tagging, and cloud sync, you never lose track of your ideas. Perfect for students, professionals, and creatives who need a reliable note-taking tool.",
+    "size": 25,
+    "reviews": 95,
+    "ratingAvg": 4.1,
+    "downloads": 7000,
+    "ratings": [
+      { "name": "1 star", "count": 5 },
+      { "name": "2 star", "count": 12 },
+      { "name": "3 star", "count": 28 },
+      { "name": "4 star", "count": 30 },
+      { "name": "5 star", "count": 20 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/DPFschbZ/demo-app-5.webp",
+    "title": "RecipeMate",
+    "companyName": "KitchenSoft",
+    "description": "RecipeMate helps you discover and share delicious recipes. Browse thousands of dishes, save your favorites, and create shopping lists automatically. Perfect for home cooks and culinary enthusiasts to explore new cuisines every day.",
+    "size": 65,
+    "reviews": 150,
+    "ratingAvg": 4.4,
+    "downloads": 10500,
+    "ratings": [
+      { "name": "1 star", "count": 6 },
+      { "name": "2 star", "count": 9 },
+      { "name": "3 star", "count": 25 },
+      { "name": "4 star", "count": 50 },
+      { "name": "5 star", "count": 60 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/rG8BwBW6/demo-app-1.webp",
+    "title": "MindEase",
+    "companyName": "WellnessWorks",
+    "description": "MindEase offers guided meditation sessions, breathing exercises, and stress-relief activities. Track your mental well-being over time and develop mindfulness habits. Perfect for anyone seeking calm and balance in a busy lifestyle.",
+    "size": 40,
+    "reviews": 180,
+    "ratingAvg": 4.3,
+    "downloads": 15000,
+    "ratings": [
+      { "name": "1 star", "count": 8 },
+      { "name": "2 star", "count": 12 },
+      { "name": "3 star", "count": 35 },
+      { "name": "4 star", "count": 60 },
+      { "name": "5 star", "count": 65 }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co.com/PGHS5z0F/demo-app-2.webp",
+    "title": "TravelEase",
+    "companyName": "Globetrotters",
+    "description": "TravelEase makes planning trips simple and fun. Discover destinations, book hotels, and explore local attractions with ease. Its travel guides and itinerary planner help you make the most of every journey.",
+    "size": 88,
+    "reviews": 300,
+    "ratingAvg": 4.6,
+    "downloads": 23000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 12 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 80 },
+      { "name": "5 star", "count": 148 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co.com/JR1kMqXY/demo-app-3.webp",
+    "title": "PhotoSpark",
+    "companyName": "MediaSoft",
+    "description": "PhotoSpark offers professional tools to capture, edit, and enhance your photos. Apply filters, adjust colors, and create stunning visuals easily. Perfect for photographers and social media enthusiasts who want their photos to stand out.",
+    "size": 72,
+    "reviews": 420,
+    "ratingAvg": 4.7,
+    "downloads": 26000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 8 },
+      { "name": "3 star", "count": 32 },
+      { "name": "4 star", "count": 150 },
+      { "name": "5 star", "count": 220 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co.com/dsjSdDyj/demo-app-4.webp",
+    "title": "GamePulse",
+    "companyName": "FunZone",
+    "description": "GamePulse brings you a collection of addictive games to play anytime. Enjoy daily challenges, leaderboards, and multiplayer modes with friends. Whether you want a quick break or a long gaming session, GamePulse has you covered.",
+    "size": 110,
+    "reviews": 500,
+    "ratingAvg": 4.5,
+    "downloads": 40000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 150 },
+      { "name": "5 star", "count": 225 }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "https://i.ibb.co.com/DPFschbZ/demo-app-5.webp",
+    "title": "WeatherWise",
+    "companyName": "ClimateTech",
+    "description": "WeatherWise provides accurate weather forecasts for locations worldwide. Get hourly, daily, and weekly updates with interactive maps and alerts for extreme weather. Plan your activities confidently and stay safe with WeatherWise.",
+    "size": 38,
+    "reviews": 100,
+    "ratingAvg": 4.2,
+    "downloads": 9000,
+    "ratings": [
+      { "name": "1 star", "count": 5 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 28 },
+      { "name": "4 star", "count": 35 },
+      { "name": "5 star", "count": 22 }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "https://i.ibb.co.com/20hM2mTG/demo-app-6.webp",
+    "title": "DailyJournal",
+    "companyName": "WriteRight",
+    "description": "DailyJournal helps you capture your thoughts, ideas, and experiences every day. Organize your entries with tags, search functionality, and cloud sync. Improve self-reflection and track personal growth effortlessly.",
+    "size": 28,
+    "reviews": 75,
+    "ratingAvg": 4.0,
+    "downloads": 6500,
+    "ratings": [
+      { "name": "1 star", "count": 5 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 20 },
+      { "name": "4 star", "count": 25 },
+      { "name": "5 star", "count": 15 }
+    ]
+  },
+  {
+    "id": 11,
+    "image": "https://i.ibb.co.com/rG8BwBW6/demo-app-1.webp",
+    "title": "CookMaster",
+    "companyName": "KitchenSoft",
+    "description": "CookMaster provides step-by-step cooking instructions for a wide variety of dishes. Save your favorite recipes, create shopping lists, and explore international cuisines. Perfect for beginners and culinary experts alike.",
+    "size": 70,
+    "reviews": 310,
+    "ratingAvg": 4.6,
+    "downloads": 21000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 90 },
+      { "name": "5 star", "count": 145 }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "https://i.ibb.co.com/PGHS5z0F/demo-app-2.webp",
+    "title": "LearnLang",
+    "companyName": "EduApps",
+    "description": "LearnLang is an interactive platform for learning new languages. Complete lessons, practice exercises, and track your progress. With gamified features and daily challenges, mastering a new language becomes fun and engaging.",
+    "size": 52,
+    "reviews": 210,
+    "ratingAvg": 4.5,
+    "downloads": 14000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 40 },
+      { "name": "4 star", "count": 60 },
+      { "name": "5 star", "count": 85 }
+    ]
+  },
+  {
+    "id": 13,
+    "image": "https://i.ibb.co.com/JR1kMqXY/demo-app-3.webp",
+    "title": "YogaMaster",
+    "companyName": "Wellness Apps",
+    "description": "YogaMaster offers guided yoga sessions for all skill levels. Track your progress, improve flexibility, and reduce stress. Follow along with video tutorials and enjoy a holistic approach to health and well-being.",
+    "size": 60,
+    "reviews": 180,
+    "ratingAvg": 4.5,
+    "downloads": 13000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 30 },
+      { "name": "4 star", "count": 60 },
+      { "name": "5 star", "count": 65 }
+    ]
+  },
+  {
+    "id": 14,
+    "image": "https://i.ibb.co.com/JR1kMqXY/demo-app-3.webp",
+    "title": "BudgetPlanner",
+    "companyName": "Finance Apps Ltd",
+    "description": "BudgetPlanner helps you manage personal finances efficiently. Track income, expenses, and savings goals with detailed reports. Plan budgets for each month and gain complete control over your financial health.",
+    "size": 35,
+    "reviews": 90,
+    "ratingAvg": 4.2,
+    "downloads": 7500,
+    "ratings": [
+      { "name": "1 star", "count": 5 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 25 },
+      { "name": "4 star", "count": 30 },
+      { "name": "5 star", "count": 20 }
+    ]
+  },
+  {
+    "id": 15,
+    "image": "https://i.ibb.co.com/dsjSdDyj/demo-app-4.webp",
+    "title": "MovieHub",
+    "companyName": "Entertainment Co",
+    "description": "MovieHub is your go-to platform for movies, trailers, and reviews. Discover new releases, create watchlists, and get personalized recommendations. Enjoy a seamless experience and never miss the latest blockbuster.",
+    "size": 110,
+    "reviews": 420,
+    "ratingAvg": 4.6,
+    "downloads": 28000,
+    "ratings": [
+      { "name": "1 star", "count": 12 },
+      { "name": "2 star", "count": 18 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 120 },
+      { "name": "5 star", "count": 220 }
+    ]
+  },
+  {
+    "id": 16,
+    "image": "https://i.ibb.co.com/DPFschbZ/demo-app-5.webp",
+    "title": "MusicStream",
+    "companyName": "SoundWave",
+    "description": "MusicStream lets you stream your favorite music anytime and anywhere. Create playlists, explore trending tracks, and enjoy high-quality audio. Perfect for music lovers who want a seamless listening experience.",
+    "size": 80,
+    "reviews": 400,
+    "ratingAvg": 4.7,
+    "downloads": 30000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 35 },
+      { "name": "4 star", "count": 120 },
+      { "name": "5 star", "count": 220 }
+    ]
+  },
+  {
+    "id": 17,
+    "image": "https://i.ibb.co.com/20hM2mTG/demo-app-6.webp",
+    "title": "DailyFitness",
+    "companyName": "HealthTech Co",
+    "description": "DailyFitness helps you track exercises, monitor progress, and stay motivated. Get workout plans tailored to your goals, along with health tips and activity tracking. Perfect for building a healthy and consistent lifestyle.",
+    "size": 65,
+    "reviews": 250,
+    "ratingAvg": 4.5,
+    "downloads": 19000,
+    "ratings": [
+      { "name": "1 star", "count": 12 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 45 },
+      { "name": "4 star", "count": 85 },
+      { "name": "5 star", "count": 88 }
+    ]
+  },
+  {
+    "id": 18,
+    "image": "https://i.ibb.co.com/rG8BwBW6/demo-app-1.webp",
+    "title": "LanguageLab",
+    "companyName": "EduApps",
+    "description": "LanguageLab is an interactive platform to help you learn new languages quickly and effectively. Complete lessons, practice with quizzes, and track your progress. With gamified features and daily exercises, mastering a language becomes fun and rewarding.",
+    "size": 55,
+    "reviews": 200,
+    "ratingAvg": 4.4,
+    "downloads": 16000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 35 },
+      { "name": "4 star", "count": 70 },
+      { "name": "5 star", "count": 70 }
+    ]
+  },
+  {
+    "id": 19,
+    "image": "https://i.ibb.co.com/PGHS5z0F/demo-app-2.webp",
+    "title": "PhotoEdit Pro",
+    "companyName": "MediaSoft",
+    "description": "PhotoEdit Pro provides professional editing tools to enhance your photos. Adjust colors, apply filters, remove backgrounds, and create stunning visuals. Ideal for photographers, designers, and social media enthusiasts looking for high-quality results.",
+    "size": 100,
+    "reviews": 220,
+    "ratingAvg": 4.6,
+    "downloads": 18000,
+    "ratings": [
+      { "name": "1 star", "count": 8 },
+      { "name": "2 star", "count": 12 },
+      { "name": "3 star", "count": 40 },
+      { "name": "4 star", "count": 60 },
+      { "name": "5 star", "count": 100 }
+    ]
+  },
+  {
+    "id": 20,
+    "image": "https://i.ibb.co.com/JR1kMqXY/demo-app-3.webp",
+    "title": "GameZone",
+    "companyName": "FunApps",
+    "description": "GameZone brings you daily gaming challenges, tournaments, and leaderboards to compete with players worldwide. Discover new games, earn rewards, and enjoy a dynamic gaming community. Perfect for casual players and competitive gamers alike.",
+    "size": 120,
+    "reviews": 500,
+    "ratingAvg": 4.4,
+    "downloads": 40000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 150 },
+      { "name": "5 star", "count": 225 }
+    ]
+  }
+]

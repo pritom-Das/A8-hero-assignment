@@ -54,30 +54,30 @@ const Installation = () => {
   // console.log(applist);
   return (
     <div>
-      <div className=" text-center">
+      <div className=" text-center mt-7">
         <h2 className="text-[#001931] font-bold text-4xl">Trending Apps</h2>
         <p className="text-[#627382] mt-1.5 text-sm">
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between mt-7">
         <p className="font-semibold text-xl">
           <span>({applist.length}) </span>Apps found
         </p>
         <div>
           <div className="dropdown dropdown-bottom dropdown-center">
             <div tabIndex={0} role="button" className="btn m-1">
-              Click
+              Sort By Download
             </div>
             <ul
               tabIndex={0}
               className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
             >
               <li>
-                <a onClick={() => handleSorting("htl")}>High to Low</a>
+                <a onClick={() => handleSorting("htl")}>Low to High</a>
               </li>
               <li>
-                <a onClick={() => handleSorting("lth")}>Low to High</a>
+                <a onClick={() => handleSorting("lth")}>High to Low</a>
               </li>
             </ul>
           </div>

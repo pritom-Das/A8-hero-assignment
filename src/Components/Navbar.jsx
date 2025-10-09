@@ -64,7 +64,9 @@ const Navbar = () => {
             </ul>
           </div>
           <img src={logo} alt="" className="w-[40px] " />
-          <p className="text-[#632EE3] font-semibold">Hero.IO</p>
+          <NavLink to="/" className="text-[#632EE3] font-semibold">
+            Hero.IO
+          </NavLink>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className=" flex gap-4 menu-horizontal px-1">

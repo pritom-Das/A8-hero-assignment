@@ -7,7 +7,7 @@ const AppsCard = ({ apps }) => {
   return (
     <NavLink
       to={`/app/${id}`}
-      className="shadow-lg  p-2 rounded-2xl transform transition duration-300 hover:scale-102 border-gray-300"
+      className="shadow-lg  p-2 rounded-2xl transform transition duration-300 hover:scale-102  border border-gray-200"
     >
       <div className=" flex flex-col items-center ">
         <img src={image} alt="" className="w-full rounded-xl" />

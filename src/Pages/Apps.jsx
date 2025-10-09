@@ -20,7 +20,7 @@ const Apps = () => {
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between w-11/12 mx-auto mt-7">
         <p className="font-semibold text-xl">
           <span>({appsdata.length}) </span>Apps found
         </p>
@@ -53,7 +53,7 @@ const Apps = () => {
         </div>
       </div>
       {/* card div */}
-      <div className="grid grid-cols-1 lg:grid-cols-4 gap-3 mt-6">
+      <div className="grid grid-cols-1 lg:grid-cols-4 gap-3 mt-6 w-11/12 mx-auto">
         {app.map((apps) => (
           <AppsCard apps={apps} key={apps.id}></AppsCard>
         ))}

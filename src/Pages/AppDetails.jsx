@@ -1,14 +1,15 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import useApps from "../Hook/useApps";
 import { NavLink, useParams } from "react-router";
 import { ArrowDownToLine, Star, ThumbsUp } from "lucide-react";
 import RatingChart from "../Components/RatingChart";
-import { addTOstore } from "../Localstorage/localstorage";
+import { addTOstore, getFromStore } from "../Localstorage/localstorage";
 
 const AppDetails = () => {
   const { appsdata } = useApps();
   const { id } = useParams();
   const IntId = parseInt(id);
+  const [installed, setInstalled] = useState(false);
   const app = appsdata.find((app) => app.id === IntId) || {};
   // console.log(app);
   const {
@@ -27,6 +28,12 @@ const AppDetails = () => {
   const handleInstallation = (id) => {
     addTOstore(id);
   };
+  useEffect(() => {
+    const appsInstore = getFromStore();
+    if (appsInstore.includes(IntId)) {
+      setInstalled(true);
+    }
+  }, [IntId]);
   return (
     <div>
       {/* app div */}
@@ -67,12 +74,18 @@ const AppDetails = () => {
             </div>
           </div>
           <div className="my-4">
-            <NavLink
-              onClick={() => handleInstallation(IntId)}
-              className="bg-[#00D390] px-5 py-3 rounded-sm"
-            >
-              Install Now <span>({size}MB)</span>
-            </NavLink>
+            {!installed ? (
+              <NavLink
+                onClick={() => handleInstallation(IntId)}
+                className="bg-[#00D390] px-5 py-3 rounded-sm"
+              >
+                Install Now <span>({size}MB)</span>
+              </NavLink>
+            ) : (
+              <NavLink className="bg-[#00D390] px-5 py-3 rounded-sm">
+                Disable
+              </NavLink>
+            )}
           </div>
         </div>
       </div>

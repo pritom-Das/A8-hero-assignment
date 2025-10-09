@@ -20,4 +20,11 @@ const addTOstore = (id) => {
   }
 };
 
-export { addTOstore, getFromStore };
+const removeFromstore = (id) => {
+  const storedapp = getFromStore();
+  const updatedStore = storedapp.filter((appid) => appid !== id);
+  localStorage.setItem("applist", JSON.stringify(updatedStore));
+};
+
+// export { addTOstore, getFromStore };
+export { addTOstore, getFromStore, removeFromstore };

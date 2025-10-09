@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import useApps from "../Hook/useApps";
-import { getFromStore } from "../Localstorage/localstorage";
+import { getFromStore, removeFromstore } from "../Localstorage/localstorage";
+// import { getFromStore } from "../Localstorage/localstorage";
 import InstallationCard from "../Components/InstallationCard";
 
 const Installation = () => {
@@ -42,6 +43,14 @@ const Installation = () => {
       setApplist(lowtohigh);
     }
   };
+
+  // const remove from sotre
+
+  const handleUninstall = (id) => {
+    removeFromstore(id);
+    //i need to update the UI here
+    setApplist((prev) => prev.filter((app) => app.id !== id));
+  };
   // console.log(applist);
   return (
     <div>
@@ -76,7 +85,10 @@ const Installation = () => {
       </div>
       <div>
         {applist.map((application) => (
-          <InstallationCard application={application}></InstallationCard>
+          <InstallationCard
+            application={application}
+            handleUninstall={handleUninstall}
+          ></InstallationCard>
         ))}
       </div>
     </div>

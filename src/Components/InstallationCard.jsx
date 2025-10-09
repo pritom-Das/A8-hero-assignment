@@ -1,9 +1,9 @@
 import React from "react";
 import { ArrowDownToLine, Star, ThumbsUp } from "lucide-react";
 
-const InstallationCard = ({ application }) => {
+const InstallationCard = ({ application, handleUninstall }) => {
   console.log(application);
-  const { image, downloads, size, ratingAvg, title } = application;
+  const { image, downloads, size, ratingAvg, title, id } = application;
   return (
     <div className="mt-3.5 shadow-xl rounded-xl border border-gray-300">
       <div className="flex  justify-between items-center p-3">
@@ -26,7 +26,12 @@ const InstallationCard = ({ application }) => {
           </div>
         </div>
         <div>
-          <button className="btn btn-success text-white">Uninstall</button>
+          <button
+            className="btn btn-success text-white"
+            onClick={() => handleUninstall(parseInt(id))}
+          >
+            Uninstall
+          </button>
         </div>
       </div>
     </div>
